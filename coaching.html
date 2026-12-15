@@ -71,6 +71,20 @@
           }
         },
         {
+          "@type": "FAQPage",
+          "@id": "https://sjdoes.com/coaching.html#faq",
+          "mainEntity": [
+            { "@type": "Question", "name": "Which package is right for me?", "acceptedAnswer": { "@type": "Answer", "text": "The Edge is focused preparation for one interview. The Advantage gives you three sessions to prepare, practise and refine your performance - it's the most popular choice. The Breakthrough adds five sessions in total, with wider career positioning and support. The Executive is bespoke advisory for senior lawyers, Partners and legal leaders." } },
+            { "@type": "Question", "name": "Do you only coach training contract applicants?", "acceptedAnswer": { "@type": "Answer", "text": "No. SJ coaches vacation scheme and training contract applicants, paralegals, NQs, associates, in-house lawyers and senior professionals going for Partner and leadership roles." } },
+            { "@type": "Question", "name": "How are sessions delivered?", "acceptedAnswer": { "@type": "Answer", "text": "All sessions are one-to-one and online via Google Meet. Being on camera helps you practise your delivery and body language, just like the real thing." } },
+            { "@type": "Question", "name": "Why is the first session chargeable?", "acceptedAnswer": { "@type": "Answer", "text": "It avoids no-shows and reflects commitment and mutual investment on both sides. You're serious about your next move - and so is SJ." } },
+            { "@type": "Question", "name": "Can you prepare me for a particular firm or role?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Send your CV and the role information before your first session so your preparation can be tailored to the firm, the role and what's known about their recruitment process." } },
+            { "@type": "Question", "name": "My interview is very soon. Can you help?", "acceptedAnswer": { "@type": "Answer", "text": "Get in touch with your interview date as soon as possible. Short-notice coaching depends on diary availability." } },
+            { "@type": "Question", "name": "How do I book?", "acceptedAnswer": { "@type": "Answer", "text": "Choose your package and click Enquire to send SJ an email. She'll confirm availability and booking details by email. Your first session is chargeable." } },
+            { "@type": "Question", "name": "Can you guarantee an offer?", "acceptedAnswer": { "@type": "Answer", "text": "No. Coaching improves your preparation, confidence and interview performance, but hiring decisions are always the employer's and individual results vary." } }
+          ]
+        },
+        {
           "@type": "BreadcrumbList",
           "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://sjdoes.com/" },
@@ -2054,7 +2068,85 @@
         color: var(--white)
       }
 
+      /* FAQ */
+      #faq {
+        background: var(--cream)
+      }
+
+      .faq-layout {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 80px;
+        align-items: start
+      }
+
+      .faq-layout .section-intro a {
+        color: var(--peach)
+      }
+
+      .faq-list {
+        border-top: 1px solid var(--sand)
+      }
+
+      .faq-list details {
+        border-bottom: 1px solid var(--sand)
+      }
+
+      .faq-list summary {
+        list-style: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 22px 0;
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 22px;
+        font-weight: 500;
+        color: var(--cocoa)
+      }
+
+      .faq-list summary::-webkit-details-marker {
+        display: none
+      }
+
+      .faq-list summary::after {
+        content: "+";
+        font-family: 'Poppins', sans-serif;
+        font-size: 22px;
+        font-weight: 300;
+        color: var(--peach);
+        flex-shrink: 0
+      }
+
+      .faq-list details[open] summary::after {
+        content: "−"
+      }
+
+      .faq-list summary:hover {
+        color: var(--peach)
+      }
+
+      .faq-list summary:focus-visible {
+        outline: 2px solid var(--peach);
+        outline-offset: 4px
+      }
+
+      .faq-list details p {
+        font-family: 'Poppins', sans-serif;
+        font-size: 14px;
+        color: var(--cocoa);
+        opacity: 0.75;
+        line-height: 1.9;
+        padding: 0 36px 24px 0
+      }
+
       @media (max-width: 900px) {
+        .faq-layout {
+          grid-template-columns: 1fr;
+          gap: 24px
+        }
+
         .how-layout {
           grid-template-columns: 1fr;
           gap: 40px
@@ -2320,6 +2412,51 @@
           <h3>She's been in the room - on both sides of the table.</h3>
           <p>Suzanne Jeffers is a qualified solicitor with over a decade of experience in and around the legal sector, including partner-level recruitment. She knows how firms assess candidates because she works with them every day.</p>
           <p><strong>That's the difference.</strong> Coaching that's rooted in real commercial awareness - not borrowed from a textbook.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container faq-layout">
+        <div>
+          <p class="section-label">Before you book</p>
+          <h2 class="section-title">Your questions, answered.</h2>
+          <p class="section-intro">Still not sure? Drop SJ an email at <a href="mailto:sj@sjdoes.com?subject=Interview%20coaching%20question">sj@sjdoes.com</a>.</p>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Which package is right for me?</summary>
+            <p>The Edge is focused preparation for one interview. The Advantage gives you three sessions to prepare, practise and refine your performance - it's the most popular choice. The Breakthrough adds five sessions in total, with wider career positioning and support. The Executive is bespoke advisory for senior lawyers, Partners and legal leaders.</p>
+          </details>
+          <details>
+            <summary>Do you only coach training contract applicants?</summary>
+            <p>No. SJ coaches vacation scheme and training contract applicants, paralegals, NQs, associates, in-house lawyers and senior professionals going for Partner and leadership roles.</p>
+          </details>
+          <details>
+            <summary>How are sessions delivered?</summary>
+            <p>All sessions are one-to-one and online via Google Meet. Being on camera helps you practise your delivery and body language, just like the real thing.</p>
+          </details>
+          <details>
+            <summary>Why is the first session chargeable?</summary>
+            <p>It avoids no-shows and reflects commitment and mutual investment on both sides. You're serious about your next move - and so is SJ.</p>
+          </details>
+          <details>
+            <summary>Can you prepare me for a particular firm or role?</summary>
+            <p>Yes. Send your CV and the role information before your first session so your preparation can be tailored to the firm, the role and what's known about their recruitment process.</p>
+          </details>
+          <details>
+            <summary>My interview is very soon. Can you help?</summary>
+            <p>Get in touch with your interview date as soon as possible. Short-notice coaching depends on diary availability.</p>
+          </details>
+          <details>
+            <summary>How do I book?</summary>
+            <p>Choose your package and click Enquire to send SJ an email. She'll confirm availability and booking details by email. Your first session is chargeable.</p>
+          </details>
+          <details>
+            <summary>Can you guarantee an offer?</summary>
+            <p>No. Coaching improves your preparation, confidence and interview performance, but hiring decisions are always the employer's and individual results vary.</p>
+          </details>
         </div>
       </div>
     </section>

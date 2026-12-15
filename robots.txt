@@ -1,10 +1,8 @@
 User-agent: *
 Allow: /
 
-# Working files and old drafts - not meant for search results
+# Working files - not meant for search results
 Disallow: /sj-does-brief.md
-Disallow: /sj-does-site.html
-Disallow: /sj-does-portfolio.html
 Disallow: /README.md
 Disallow: /CLAUDE.md
 
