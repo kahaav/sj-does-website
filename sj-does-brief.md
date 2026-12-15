@@ -95,7 +95,13 @@ Connecting exceptional legal talent at partner level with the right opportunitie
 
 ### 6. Coaching
 *Confidence. Growth.*
-Interview coaching for legal professionals at all levels using a 5-stage framework. Show up, stand out and own the room — from NQ to Partner. Delivered via phone or video call. Sessions start at £100/hour.
+Interview coaching for legal professionals at all levels using a 5-stage framework. Show up, stand out and own the room — from NQ to Partner. All sessions are one-to-one and online via Google Meet. The first session is always chargeable, to avoid no-shows and reflect commitment and mutual investment on both sides. Full details on the coaching page (coaching.html).
+
+**Packages:**
+- **The Edge** — £249 · 1 × 60-minute session (single-session rate)
+- **The Advantage** — £649 · 3 × 60-minute sessions (save £98 vs. £747 booked individually) — most popular
+- **The Breakthrough** — £999 · 5 × 60-minute sessions (save £246 vs. £1,245 booked individually)
+- **The Executive** — from £2,000 · bespoke advisory for senior associates, Partners, GCs and legal leaders
 **Tags:** Interview Prep · Framework · Mindset
 
 ---
